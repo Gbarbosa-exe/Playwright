@@ -1,0 +1,30 @@
+# ============================
+# Node / JavaScript
+# ============================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# ============================
+# Playwright
+# ============================
+playwright/node_modules/
+playwright/test-results/
+playwright/playwright-report/
+playwright/blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# ============================
+# IDE / Sistema
+# ============================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ============================
+# Env / Secrets
+# ============================
+.env
+.env.*

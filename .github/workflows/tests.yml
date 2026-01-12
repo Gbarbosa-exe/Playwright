@@ -1,0 +1,13 @@
+name: Tests
+# Define events that trigger the workflow
+on: 
+  workflow_dispatch:
+    #define jobs 
+jobs:
+    tests:
+    #define execution environment
+        runs-on: ubuntu-latest
+      #define steps
+        steps:
+            - name: execute echo
+              run: echo "This is a test workflow"
