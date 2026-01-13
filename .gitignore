@@ -9,9 +9,9 @@ yarn-error.log*
 # Playwright
 # ============================
 playwright/node_modules/
-playwright/test-results/
-playwright/playwright-report/
-playwright/blob-report/
+test-results/
+playwright-report/
+blob-report/
 playwright/.cache/
 playwright/.auth/
 
